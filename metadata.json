@@ -1,0 +1,8 @@
+{
+  "name": "Among Us Brasileirão",
+  "description": "Jogo de dedução social 2D inspirado em Among Us com os 20 clubes do Brasileirão dentro da Arena Brasileirão.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

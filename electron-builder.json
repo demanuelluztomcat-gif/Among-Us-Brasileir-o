@@ -1,0 +1,26 @@
+{
+  "appId": "com.amongus.brasileirao",
+  "productName": "Among Us Brasileirao",
+  "directories": {
+    "output": "release"
+  },
+  "files": [
+    "dist/**/*",
+    "electron/main.cjs",
+    "package.json"
+  ],
+  "extraMetadata": {
+    "main": "electron/main.cjs"
+  },
+  "mac": {
+    "target": ["dmg"],
+    "category": "public.app-category.games"
+  },
+  "win": {
+    "target": ["nsis"]
+  },
+  "linux": {
+    "target": ["zip"],
+    "category": "Game"
+  }
+}
